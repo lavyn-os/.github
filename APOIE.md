@@ -8,7 +8,7 @@ informação de ninguém e não tem servidor espiando o seu computador. Ele é m
 O seu apoio paga o que mantém o projeto vivo:
 
 - **Inteligência artificial**: as assinaturas das ferramentas de IA que ajudam a programar, revisar e testar o Lavyn
-  todos os dias, e o desenvolvimento da **Iryn**, a assistente do Lavyn que roda **no seu próprio computador**, sem
+  todos os dias, a desenvolver soluções complexas e a criar tecnologias novas para testes, e o desenvolvimento da **Iryn**, a assistente do Lavyn que roda **no seu próprio computador**, sem
   mandar as suas conversas para a internet (modelos, voz e memória locais precisam de máquina e disco para treinar e
   testar);
 - **Máquinas e energia** para construir e testar o sistema e os programas;
