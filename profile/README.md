@@ -7,8 +7,8 @@ Livre (GPL-3.0), sem anúncios e sem coleta de dados.</p>
 
 ### O que está aqui
 
-- **Programas do Lavyn**: em breve, os primeiros programas abertos ao público, com a tabela do que já está pronto e do
-  que ainda falta testar em outros computadores.
+- **[Programas do Lavyn](https://github.com/lavyn-os/programas)**: os seis primeiros já estão abertos ao público:
+  Calculadora, Calendário, Investimentos, Relógio, Tempo e Viagens.
 
 ### Apoie
 
